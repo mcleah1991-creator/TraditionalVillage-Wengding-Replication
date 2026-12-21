@@ -1,0 +1,32 @@
+# EXP-2.1. Native geometry functions only. One unordered pair per sheet.
+# A = lane before polygon, feature before core, otherwise geometry IRI order.
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX ex: <urn:wd:exp21:>
+SELECT ?sheet ?state ?frame ?sridA ?sridB ?ea ?eb ?a ?b
+       ?withinAB ?containsBA ?disjointAB ?intersectsAB ?touchesAB
+WHERE {
+  VALUES (?sheet ?frame ?expected) {
+    ("PL09" "PL09-Im0-501-S3" "urn:uuid:6baa1592-1d58-5c84-bf8c-34c51c423ac7")
+    ("M3" "PL15-Im0-1176-S3" "urn:uuid:c78fc14b-d78b-50cd-a08a-22ca169c3aa9")
+  }
+  VALUES ?state { "S3" }
+  ?ea a geo:Feature ; geo:hasGeometry ?a .
+  ?eb a geo:Feature ; geo:hasGeometry ?b .
+  ?a a geo:Geometry ; ex:sheet ?sheet ; ex:state ?state ; ex:frame ?frame ;
+     ex:role "physical_or_mapped_feature" ; ex:group ?ga ; geo:asWKT ?wa .
+  ?b a geo:Geometry ; ex:sheet ?sheet ; ex:state ?state ; ex:frame ?frame ;
+     ex:role "physical_or_mapped_feature" ; ex:group ?gb ; geo:asWKT ?wb .
+  BIND(IF(?ga="zone",2,IF(?ga="lane",0,1)) AS ?ka)
+  BIND(IF(?gb="zone",2,IF(?gb="lane",0,1)) AS ?kb)
+  FILTER(?ea != ?eb && (?ka < ?kb || (?ka = ?kb && STR(?a) < STR(?b))))
+  BIND(geof:getSRID(?wa) AS ?sridA)
+  BIND(geof:getSRID(?wb) AS ?sridB)
+  FILTER(STR(?sridA)=?expected && ?sridA=?sridB)
+  BIND(geof:sfWithin(?wa,?wb) AS ?withinAB)
+  BIND(geof:sfContains(?wb,?wa) AS ?containsBA)
+  BIND(geof:sfDisjoint(?wa,?wb) AS ?disjointAB)
+  BIND(geof:sfIntersects(?wa,?wb) AS ?intersectsAB)
+  BIND(geof:sfTouches(?wa,?wb) AS ?touchesAB)
+}
+ORDER BY ?sheet ?a ?b

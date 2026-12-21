@@ -1,0 +1,3406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xml:base="https://w3id.org/tradvillage/ontology/traditionalvillage/" ontologyIRI="https://w3id.org/tradvillage/ontology/traditionalvillage" versionIRI="https://w3id.org/tradvillage/ontology/traditionalvillage/1.4.2-candidate">
+    <Prefix name="" IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/"/>
+    <Prefix name="TV" IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Import>https://cidoc-crm.org/extensions/lrmoo/owl/1.0/LRMoo_v1.0.owl</Import>
+    <Import>https://cidoc-crm.org/owl/7.1.3/CIDOC_CRM_v7.1.3.owl</Import>
+    <Import>https://cidoc-crm.org/extensions/crmba/owl/1.4/CRMba_v1.4.owl</Import>
+    <Import>https://cidoc-crm.org/extensions/crmgeo/owl/1.2/CRMgeo_v1.2.owl</Import>
+    <Import>https://cidoc-crm.org/extensions/crmsci/owl/2.0/CRMsci_v2.0.owl</Import>
+    <Import>https://cidoc-crm.org/extensions/crmarchaeo/owl/2.1.1/CRMarchaeo_v2.1.1.owl</Import>
+    <Import>https://w3id.org/bot/bot.ttl</Import>
+    <Import>http://www.opengis.net/ont/geosparql</Import>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F27_Work_Creation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F30_Manifestation_Creation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F32_Item_Production_Event"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F5_Item"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E11_Modification"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E16_Measurement"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E20_Biological_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E2_Temporal_Entity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E31_Document"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E32_Authority_Document"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_E41_Linguistic_Appellation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_Linguistic_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E35_Title"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E36_Visual_Item"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E42_Identifier"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E4_Period"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E54_Dimension"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E58_Measurement_Unit"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E5_Event"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E63_Beginning_of_Existence"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E65_Creation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E70_Thing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E71_Human-Made_Thing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E77_Persistent_Item"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E90_Symbolic_Object"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV56_Function_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B2_Morphological_Building_Section"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B5_Stratigraphic_Building_Unit"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP10_DeclarativeTime-Span"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP11_Temporal_Reference_System"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP13_Phenomenal_Time-Span"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP2_Phenomenal_Place"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP3_Reference_Space"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP4_Spatial_Coordinate_Reference_System"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S15_Observable_Entity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S20_Rigid_Physical_Feature"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S21_Measurement"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S4_Observation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.opengis.net/ont/geosparql#Geometry"/>
+    </Declaration>
+    
+    
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV21a_Local_Natural_Environment_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV10_Building_Cluster"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV11_Village_Boundary"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV12_Abstract_Boundary"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV13_Natural_Boundary"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV14_Landmark"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV15_Street-and-lane_network"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV16_Forest"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV17_Natural_forest"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV18_Water_body"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV19_Spatial_node"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV1_Built_Landmark"/>
+    </Declaration>
+    
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV22_Terrain_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV23_Landform_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV24_Village_spatial_pattern"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV25_Street-Network_Pattern"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV27_Climate"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28_Public_Space"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28a_Non-nodal_Public_Space"/>
+    </Declaration>
+    
+    
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV2_Built_Boundary"/>
+    </Declaration>
+    
+    
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV311_Tower_Bridge_Pavilion"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV312_Well_spring_etc."/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV313_Ditch_canal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV314_壕沟寨墙"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV315_堤坝涵洞"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV316_石阶铺地"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV317_码头驳岸"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV318_碑幢刻石"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV319_庭院园林"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31_Building_Structure_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31a_古树名木"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31b_产业遗存"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31c_特殊设施"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV32_Load-bearing_Component"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV33_Enclosure_Component"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV34_Functional_Component"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV35_Decorative_Motif"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV36_Courtyard_Layout_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV3_Path"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV40_Actor_Role"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV41_Work_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV42_Belief_System"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44a_婚恋"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44b_成年礼"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44c_葬礼"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44d_诞生礼"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45a_交易与集市习俗"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45b_劳动组织习俗"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45c_家庭经济习俗"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45d_社会组织与治理习俗"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45e_聚落选址习俗"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV46_Seasonal_and_Festival_Activity_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV47_Belief_and_Sacrificial_Activities"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV48_Spatial_Attribute"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV4_Natural_Landmark"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV50_Ancient_Text"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV51_Modern_Work"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52a_Construction_and_Building_Techniques"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52b_Production_and_Everyday-life_Techniques"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52c_Decorative_and_Applied_Crafts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52d_Settlement_Siting_and_Environmental_Shaping_Techniques"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53a_Performance_Arts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53b_Oral_and_Narrative_Arts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53c_Plastic_and_Decorative_Arts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV54_Technical_Procedure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV55_Performance_Script"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV5_Planted_Forest"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV6_Farmland"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV7_Traditional_village"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV8_Mountain_Range"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building_site"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Interface"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Space"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Storey"/>
+    </Declaration>
+    
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R16i_was_created_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R17i_was_created_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R24i_was_created_through"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R27_materialized"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R28_produced"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R28i_was_produced_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R3_is_realised_in"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R3i_realises"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R4_embodies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R4i_is_embodied_in"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R73_takes_representative_attribute_from"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R73i_bears_representative_attribute_for"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R7_exemplifies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R7i_is_exemplified_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P102_has_title"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P108_has_produced"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P11_had_participant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P128_carries"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P138_represents"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P156_occupies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P43_has_dimension"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P51_has_former_or_current_owner"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53i_is_former_or_current_location_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P55_has_current_location"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P65_shows_visual_item"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P69_has_association_with"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P69i_is_associated_with"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P70_documents"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P71_lists"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P74_has_current_or_former_residence"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P74i_is_current_or_former_residence_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P89_falls_within"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P89i_contains"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P91_has_unit"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P94_has_created"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmba/BP2i_is_constituted_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q15_time_is_expressed_in_terms_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q6_is_at_rest_in_relation_to"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q6i_rests_in_relation_to"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q7_describes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q7i_is_described_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q9_is_expressed_in_terms_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q9i_terms_express"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB4_has_space"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB5_has_storey"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_element"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_zone"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_element"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_building"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_sub-element"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_interface_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersecting_element"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersects_zone"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP10_affects_local_natural_environment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP11_is_formed_under_local_environment"/>
+    </Declaration>
+    
+    
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP15_consists_of_material"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP16_has_work_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP17_has_belief_system_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP18_has_function_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP19_has_courtyard_layout_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP1_has_village_spatial_pattern"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP20_建筑结构是"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21_is_ritual_process_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21i_includes_ritual_process"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP22_has_customary_practice"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP23_has_building_structural_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24_has_ritual_activity_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24i_该类型是...活动"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP25_has_spatial_attribute_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26_has_next_step"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26i_前一个流程是"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP27_has_ritual_place"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP28_points_to"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP29_is_associated_with_village_community"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP2_influences_village_spatial_pattern_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP30_has_technique_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP31_has_folk_art_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP3_has_topography_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP4_has_landform_type"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP5_has_street-alley_pattern_type"/>
+    </Declaration>
+    
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP7_has_village_spatial_element"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP8_is_composed_of_built_works"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP9_is_jointly_composed_of_(paths_and_nodes)"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P82_at_some_time_within"/>
+    </Declaration>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Declaration>
+        <AnnotationProperty IRI="http://www.w3.org/2003/06/sw-vocab-status/ns#term_status"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://www.w3.org/2004/02/skos/core#notation"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://www.w3.org/2004/02/skos/core#prefLabel"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="https://schema.org/domainIncludes"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="https://schema.org/rangeIncludes"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F27_Work_Creation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E65_Creation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F55_Collective_Agent"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F5_Item"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E11_Modification"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E63_Beginning_of_Existence"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S17_Physical_Genesis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E16_Measurement"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E16_Measurement"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S21_Measurement"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E71_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S20_Rigid_Physical_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E31_Document"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E32_Authority_Document"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E31_Document"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_E41_Linguistic_Appellation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_Linguistic_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_E41_Linguistic_Appellation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_Linguistic_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E35_Title"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E33_Linguistic_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E35_Title"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E77_Persistent_Item"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E42_Identifier"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E5_Event"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E4_Period"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E5_Event"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S15_Observable_Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E63_Beginning_of_Existence"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E5_Event"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E65_Creation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E63_Beginning_of_Existence"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E65_Creation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E70_Thing"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E77_Persistent_Item"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E71_Human-Made_Thing"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E70_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E90_Symbolic_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E77_Persistent_Item"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E5_Event"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV56_Function_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B2_Morphological_Building_Section"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B2_Morphological_Building_Section"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B5_Stratigraphic_Building_Unit"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP10_DeclarativeTime-Span"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP13_Phenomenal_Time-Span"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP2_Phenomenal_Place"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S4_Observation"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.opengis.net/ont/geosparql#Geometry"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.opengis.net/ont/geosparql#Geometry"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP7_Declarative_Spacetime_Volume"/>
+    </SubClassOf>
+    
+    
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV21a_Local_Natural_Environment_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV10_Building_Cluster"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV11_Village_Boundary"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV12_Abstract_Boundary"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV11_Village_Boundary"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV12_Abstract_Boundary"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV13_Natural_Boundary"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV11_Village_Boundary"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV13_Natural_Boundary"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV13_Natural_Boundary"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV14_Landmark"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV14_Landmark"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV15_Street-and-lane_network"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV15_Street-and-lane_network"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV16_Forest"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV17_Natural_forest"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV16_Forest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV18_Water_body"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV19_Spatial_node"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28_Public_Space"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV1_Built_Landmark"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV1_Built_Landmark"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV14_Landmark"/>
+    </SubClassOf>
+    
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV22_Terrain_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV23_Landform_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV24_Village_spatial_pattern"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV25_Street-Network_Pattern"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV27_Climate"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28_Public_Space"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28_Public_Space"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28a_Non-nodal_Public_Space"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV28_Public_Space"/>
+    </SubClassOf>
+    
+    
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV2_Built_Boundary"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV2_Built_Boundary"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV11_Village_Boundary"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV2_Built_Boundary"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    
+    
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV311_Tower_Bridge_Pavilion"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV312_Well_spring_etc."/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV18_Water_body"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV313_Ditch_canal"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV314_壕沟寨墙"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV315_堤坝涵洞"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV316_石阶铺地"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV317_码头驳岸"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV318_碑幢刻石"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV319_庭院园林"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31_Building_Structure_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31a_古树名木"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E20_Biological_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31b_产业遗存"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31c_特殊设施"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV32_Load-bearing_Component"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV33_Enclosure_Component"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV34_Functional_Component"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV35_Decorative_Motif"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E36_Visual_Item"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV36_Courtyard_Layout_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV3_Path"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV3_Path"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV40_Actor_Role"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV41_Work_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV42_Belief_System"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44a_婚恋"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44b_成年礼"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44c_葬礼"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44d_诞生礼"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45a_交易与集市习俗"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45b_劳动组织习俗"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45c_家庭经济习俗"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45d_社会组织与治理习俗"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45e_聚落选址习俗"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV46_Seasonal_and_Festival_Activity_Type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV47_Belief_and_Sacrificial_Activities"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV48_Spatial_Attribute"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV4_Natural_Landmark"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV14_Landmark"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV50_Ancient_Text"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV51_Modern_Work"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52a_Construction_and_Building_Techniques"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52b_Production_and_Everyday-life_Techniques"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52c_Decorative_and_Applied_Crafts"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52d_Settlement_Siting_and_Environmental_Shaping_Techniques"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53a_Performance_Arts"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53b_Oral_and_Narrative_Arts"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53c_Plastic_and_Decorative_Arts"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV54_Technical_Procedure"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV55_Performance_Script"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV5_Planted_Forest"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV5_Planted_Forest"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV16_Forest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV6_Farmland"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV6_Farmland"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV7_Traditional_village"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV8_Mountain_Range"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building_site"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Interface"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmsci/S20_Rigid_Physical_Feature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Space"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Storey"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </SubClassOf>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB4_has_space"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB5_has_storey"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_element"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_building"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+    </SubObjectPropertyOf>
+    
+    
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP15_consists_of_material"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P45_consists_of"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP16_has_work_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP18_has_function_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP19_has_courtyard_layout_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP1_has_village_spatial_pattern"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP20_建筑结构是"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21_is_ritual_process_of"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21i_includes_ritual_process"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24_has_ritual_activity_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24i_该类型是...活动"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP25_has_spatial_attribute_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26_has_next_step"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P69_has_association_with"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26i_前一个流程是"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P69i_is_associated_with"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP30_has_technique_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP31_has_folk_art_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP3_has_topography_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP4_has_landform_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP5_has_street-alley_pattern_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP7_has_village_spatial_element"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP8_is_composed_of_built_works"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP9_is_jointly_composed_of_(paths_and_nodes)"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21_is_ritual_process_of"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21i_includes_ritual_process"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24_has_ritual_activity_type"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24i_该类型是...活动"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26_has_next_step"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26i_前一个流程是"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R16i_was_created_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R17i_was_created_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R24i_was_created_through"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R27_materialized"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F32_Item_Production_Event"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R28_produced"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F32_Item_Production_Event"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R28i_was_produced_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F5_Item"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R3_is_realised_in"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R3i_realises"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R4_embodies"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R4i_is_embodied_in"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R73_takes_representative_attribute_from"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R73i_bears_representative_attribute_for"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R7_exemplifies"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F5_Item"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R7i_is_exemplified_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P102_has_title"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E71_Human-Made_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P108_has_produced"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P128_carries"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P138_represents"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E36_Visual_Item"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P156_occupies"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E2_Temporal_Entity"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P51_has_former_or_current_owner"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53i_is_former_or_current_location_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P55_has_current_location"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P65_shows_visual_item"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P69i_is_associated_with"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P70_documents"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E31_Document"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P71_lists"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E32_Authority_Document"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P74_has_current_or_former_residence"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P74i_is_current_or_former_residence_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E4_Period"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P89_falls_within"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P89i_contains"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P91_has_unit"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E54_Dimension"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P94_has_created"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E65_Creation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmba/BP2i_is_constituted_by"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q15_time_is_expressed_in_terms_of"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP10_DeclarativeTime-Span"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q6_is_at_rest_in_relation_to"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP3_Reference_Space"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q6i_rests_in_relation_to"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q7_describes"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP4_Spatial_Coordinate_Reference_System"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q7i_is_described_by"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP3_Reference_Space"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q9_is_expressed_in_terms_of"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q9i_terms_express"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP4_Spatial_Coordinate_Reference_System"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB4_has_space"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB5_has_storey"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_zone"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_element"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_building"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_sub-element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_interface_of"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Interface"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersecting_element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersects_zone"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyDomain>
+    
+    
+    
+    
+    
+    
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP11_is_formed_under_local_environment"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyDomain>
+    
+    
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP15_consists_of_material"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP16_has_work_type"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP17_has_belief_system_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP18_has_function_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP19_has_courtyard_layout_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building_site"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP1_has_village_spatial_pattern"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP20_建筑结构是"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21_is_ritual_process_of"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21i_includes_ritual_process"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP22_has_customary_practice"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP23_has_building_structural_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24_has_ritual_activity_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24i_该类型是...活动"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP25_has_spatial_attribute_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26_has_next_step"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26i_前一个流程是"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP27_has_ritual_place"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP28_points_to"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP29_is_associated_with_village_community"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP2_influences_village_spatial_pattern_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP30_has_technique_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP31_has_folk_art_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP3_has_topography_type"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP4_has_landform_type"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP5_has_street-alley_pattern_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV15_Street-and-lane_network"/>
+    </ObjectPropertyDomain>
+    
+    
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP7_has_village_spatial_element"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP8_is_composed_of_built_works"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV10_Building_Cluster"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP9_is_jointly_composed_of_(paths_and_nodes)"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV15_Street-and-lane_network"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R16i_was_created_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F27_Work_Creation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R17i_was_created_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R24i_was_created_through"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F30_Manifestation_Creation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R27_materialized"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R28_produced"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F5_Item"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R28i_was_produced_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F32_Item_Production_Event"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R3_is_realised_in"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R3i_realises"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R4_embodies"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R4i_is_embodied_in"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R73_takes_representative_attribute_from"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R73i_bears_representative_attribute_for"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R7_exemplifies"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://iflastandards.info/ns/lrm/lrmoo/R7i_is_exemplified_by"/>
+        <Class IRI="http://iflastandards.info/ns/lrm/lrmoo/F5_Item"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P102_has_title"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E35_Title"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P108_has_produced"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P128_carries"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E90_Symbolic_Object"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P138_represents"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P156_occupies"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P51_has_former_or_current_owner"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53i_is_former_or_current_location_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P55_has_current_location"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P65_shows_visual_item"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E36_Visual_Item"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P69i_is_associated_with"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P70_documents"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P71_lists"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P74_has_current_or_former_residence"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P74i_is_current_or_former_residence_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P89_falls_within"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P89i_contains"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P91_has_unit"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E58_Measurement_Unit"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P94_has_created"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmba/BP2i_is_constituted_by"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B5_Stratigraphic_Building_Unit"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q15_time_is_expressed_in_terms_of"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP11_Temporal_Reference_System"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q6_is_at_rest_in_relation_to"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q6i_rests_in_relation_to"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP3_Reference_Space"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q7_describes"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP3_Reference_Space"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q7i_is_described_by"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP4_Spatial_Coordinate_Reference_System"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q9_is_expressed_in_terms_of"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP4_Spatial_Coordinate_Reference_System"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/extensions/crmgeo/Q9i_terms_express"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmgeo/SP6_Declarative_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB4_has_space"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Space"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB5_has_storey"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Storey"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_zone"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_building"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_sub-element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_interface_of"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersecting_element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersects_zone"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP10_affects_local_natural_environment"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV21_Local_Natural_Environment_Setting"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP11_is_formed_under_local_environment"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV21_Local_Natural_Environment_Setting"/>
+    </ObjectPropertyRange>
+    
+    
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP15_consists_of_material"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP16_has_work_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV41_Work_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP17_has_belief_system_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV42_Belief_System"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP18_has_function_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV56_Function_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP19_has_courtyard_layout_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV36_Courtyard_Layout_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP1_has_village_spatial_pattern"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV24_Village_spatial_pattern"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP20_建筑结构是"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31_Building_Structure_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21_is_ritual_process_of"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP21i_includes_ritual_process"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP22_has_customary_practice"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP23_has_building_structural_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV31_Building_Structure_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24_has_ritual_activity_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP24i_该类型是...活动"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP25_has_spatial_attribute_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV48_Spatial_Attribute"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26_has_next_step"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP26i_前一个流程是"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP27_has_ritual_place"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP28_points_to"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP29_is_associated_with_village_community"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP2_influences_village_spatial_pattern_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV24_Village_spatial_pattern"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP30_has_technique_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP31_has_folk_art_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP3_has_topography_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV22_Terrain_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP4_has_landform_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV23_Landform_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP5_has_street-alley_pattern_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV25_Street-Network_Pattern"/>
+    </ObjectPropertyRange>
+    
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP7_has_village_spatial_element"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP8_is_composed_of_built_works"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B1_Built_Work"/>
+    </ObjectPropertyRange>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_element"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersecting_element"/>
+    </DisjointObjectProperties>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_zone"/>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersects_zone"/>
+    </DisjointObjectProperties>
+    <SubObjectPropertyOf>
+        <ObjectPropertyChain>
+            <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/>
+            <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/>
+        </ObjectPropertyChain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/>
+    </SubObjectPropertyOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV56_Function_Type</IRI>
+        <Literal xml:lang="zh">TV56_功能类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV21a_Local_Natural_Environment_Type</IRI>
+        <Literal xml:lang="en">Local natural environment type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV21a_Local_Natural_Environment_Type</IRI>
+        <Literal xml:lang="zh">TV21a_乡土自然环境类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB4_has_space</IRI>
+        <Literal xml:lang="en">has space</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB5_has_storey</IRI>
+        <Literal xml:lang="en">has storey</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_element</IRI>
+        <Literal xml:lang="en">PB adjacent element</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_element</IRI>
+        <Literal xml:lang="zh">PB10 相邻构件</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_zone</IRI>
+        <Literal xml:lang="en">PB adjacent zone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_element</IRI>
+        <Literal xml:lang="en">contains element</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone</IRI>
+        <Literal xml:lang="en">contains zone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_building</IRI>
+        <Literal xml:lang="en">PB has building</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element</IRI>
+        <Literal xml:lang="en">PB has element</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_sub-element</IRI>
+        <Literal xml:lang="en">PB6 has sub-element</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_sub-element</IRI>
+        <Literal xml:lang="zh">PB6 包含子构件</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_interface_of</IRI>
+        <Literal xml:lang="en">PB_interface_of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersecting_element</IRI>
+        <Literal xml:lang="en">PB intersecting element</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersecting_element</IRI>
+        <Literal xml:lang="zh">PB9 相交构件</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersects_zone</IRI>
+        <Literal xml:lang="en">PB intersects zone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP10_affects_local_natural_environment</IRI>
+        <Literal xml:lang="zh">TP10 影响乡土自然环境</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP11_is_formed_under_local_environment</IRI>
+        <Literal xml:lang="zh">TP11 在…环境下形成</Literal>
+    </AnnotationAssertion>
+    
+    
+    
+    
+    
+    
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP15_consists_of_material</IRI>
+        <Literal xml:lang="zh">TP15 由…材质构成</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP16_has_work_type</IRI>
+        <Literal xml:lang="zh">TP16 作品类型是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP17_has_belief_system_type</IRI>
+        <Literal xml:lang="zh">TP17 信仰体系是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP18_has_function_type</IRI>
+        <Literal xml:lang="zh">TP18 功能是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP19_has_courtyard_layout_type</IRI>
+        <Literal xml:lang="zh">TP19 布局是（类型）</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP1_has_village_spatial_pattern</IRI>
+        <Literal xml:lang="en">TP1 has village spatial pattern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP1_has_village_spatial_pattern</IRI>
+        <Literal xml:lang="zh">TP1_具有聚落格局类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP20_建筑结构是</IRI>
+        <Literal xml:lang="zh">TP20 建筑结构是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP21_is_ritual_process_of</IRI>
+        <Literal xml:lang="zh">TP21 是…的礼俗或流程</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP21i_includes_ritual_process</IRI>
+        <Literal xml:lang="zh">TP21i_该类型用于礼俗程序</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP22_has_customary_practice</IRI>
+        <Literal xml:lang="zh">TP22_有习俗</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP23_has_building_structural_type</IRI>
+        <Literal xml:lang="zh">TP23_有聚落层建筑结构类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP24_has_ritual_activity_type</IRI>
+        <Literal xml:lang="zh">TP24_活动类型是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP25_has_spatial_attribute_type</IRI>
+        <Literal xml:lang="zh">TP25_空间属性是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP26_has_next_step</IRI>
+        <Literal xml:lang="zh">TP26_下一个流程是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP27_has_ritual_place</IRI>
+        <Literal xml:lang="en">TP27 has customary ritual place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP27_has_ritual_place</IRI>
+        <Literal xml:lang="zh">TP27_礼俗程序采用的地点</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP28_points_to</IRI>
+        <Literal xml:lang="zh">TP28_指向</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP29_is_associated_with_village_community</IRI>
+        <Literal xml:lang="zh">TP29_与村落社会相关</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP2_influences_village_spatial_pattern_type</IRI>
+        <Literal xml:lang="en">TP2 influences village spatial pattern type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP2_influences_village_spatial_pattern_type</IRI>
+        <Literal xml:lang="zh">TP2 影响...形态类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP30_has_technique_type</IRI>
+        <Literal xml:lang="zh">TP30_技艺类型是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP31_has_folk_art_type</IRI>
+        <Literal xml:lang="zh">TP31_民间艺术类型是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP3_has_topography_type</IRI>
+        <Literal xml:lang="en">TP3 has topography type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP3_has_topography_type</IRI>
+        <Literal xml:lang="zh">TP3 是...地形</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP4_has_landform_type</IRI>
+        <Literal xml:lang="en">TP4 has landform type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP4_has_landform_type</IRI>
+        <Literal xml:lang="zh">TP4 是...地貌</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP5_has_street-alley_pattern_type</IRI>
+        <Literal xml:lang="en">TP5 has street-alley pattern type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP5_has_street-alley_pattern_type</IRI>
+        <Literal xml:lang="zh">TP5 街巷格局类型是</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP7_has_village_spatial_element</IRI>
+        <Literal xml:lang="en">TP7 has village spatial element</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP7_has_village_spatial_element</IRI>
+        <Literal xml:lang="zh">TP7_聚落具有空间组成要素</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP8_is_composed_of_built_works</IRI>
+        <Literal xml:lang="zh">TP8_以建成作品为组团成员</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV10_Building_Cluster</IRI>
+        <Literal xml:lang="zh">TV10_建筑组团</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV11_Village_Boundary</IRI>
+        <Literal xml:lang="zh">TV11_村落边界</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV12_Abstract_Boundary</IRI>
+        <Literal xml:lang="zh">TV12_抽象边界</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV13_Natural_Boundary</IRI>
+        <Literal xml:lang="zh">TV13_自然边界</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV14_Landmark</IRI>
+        <Literal xml:lang="zh">TV14_标志物</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV15_Street-and-lane_network</IRI>
+        <Literal xml:lang="zh">TV15_街巷系统</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV16_Forest</IRI>
+        <Literal xml:lang="zh">TV16_林</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV17_Natural_forest</IRI>
+        <Literal xml:lang="zh">TV17_自然林</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV18_Water_body</IRI>
+        <Literal xml:lang="zh">TV18_水体</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV19_Spatial_node</IRI>
+        <Literal xml:lang="en">TV19 Nodal public space</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV19_Spatial_node</IRI>
+        <Literal xml:lang="zh">TV19_节点性公共空间</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV1_Built_Landmark</IRI>
+        <Literal xml:lang="zh">TV1_建构标志物</Literal>
+    </AnnotationAssertion>
+    
+    
+    
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV22_Terrain_Type</IRI>
+        <Literal xml:lang="zh">TV22_地形</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV23_Landform_Type</IRI>
+        <Literal xml:lang="zh">TV23_地貌</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV24_Village_spatial_pattern</IRI>
+        <Literal xml:lang="zh">TV24_ 村落形态</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV24_Village_spatial_pattern</IRI>
+        <Literal xml:lang="en">TV24_Village_spatial_pattern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV25_Street-Network_Pattern</IRI>
+        <Literal xml:lang="en">TV25_Street-Network_Pattern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV25_Street-Network_Pattern</IRI>
+        <Literal xml:lang="zh">TV25_街巷格局</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community</IRI>
+        <Literal xml:lang="en">TV26_Village_Community</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community</IRI>
+        <Literal xml:lang="zh">TV26_村落社会</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV27_Climate</IRI>
+        <Literal xml:lang="zh">TV27_气候</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV28_Public_Space</IRI>
+        <Literal xml:lang="zh">TV28_公共空间</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV28a_Non-nodal_Public_Space</IRI>
+        <Literal xml:lang="zh">TV28a_非节点公共空间</Literal>
+    </AnnotationAssertion>
+    
+    
+    
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV2_Built_Boundary</IRI>
+        <Literal xml:lang="zh">TV2_建构边界</Literal>
+    </AnnotationAssertion>
+    
+    
+    
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV311_Tower_Bridge_Pavilion</IRI>
+        <Literal xml:lang="zh">TV311_塔桥亭阁</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV312_Well_spring_etc.</IRI>
+        <Literal xml:lang="zh">TV312_井泉</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV313_Ditch_canal</IRI>
+        <Literal xml:lang="zh">TV313_沟渠</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV31_Building_Structure_Type</IRI>
+        <Literal xml:lang="zh">TV31_建筑结构</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV32_Load-bearing_Component</IRI>
+        <Literal xml:lang="zh">TV32_承重构件</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV33_Enclosure_Component</IRI>
+        <Literal xml:lang="zh">TV33_围护构件</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV34_Functional_Component</IRI>
+        <Literal xml:lang="zh">TV34_功能构件</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV35_Decorative_Motif</IRI>
+        <Literal xml:lang="zh">TV35_装饰符</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV36_Courtyard_Layout_Type</IRI>
+        <Literal xml:lang="zh">TV36_院落布局</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV3_Path</IRI>
+        <Literal xml:lang="zh">TV3_路径</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV40_Actor_Role</IRI>
+        <Literal xml:lang="zh">TV40_人物角色</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV41_Work_Type</IRI>
+        <Literal xml:lang="zh">TV41_作品类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV42_Belief_System</IRI>
+        <Literal xml:lang="zh">TV42_信仰体系</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV43_Folk_Ritual_Activity_Type</IRI>
+        <Literal xml:lang="zh">TV43_民俗礼仪活动</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV44_Life-cycle_Ritual_Type</IRI>
+        <Literal xml:lang="zh">TV44_人生礼仪</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV45_社会与经济习俗</IRI>
+        <Literal xml:lang="zh">TV45_社会与经济习俗</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV46_Seasonal_and_Festival_Activity_Type</IRI>
+        <Literal xml:lang="zh">TV46_岁时与节庆活动</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV47_Belief_and_Sacrificial_Activities</IRI>
+        <Literal xml:lang="zh">TV47_信仰与祭祀活动</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV48_Spatial_Attribute</IRI>
+        <Literal xml:lang="zh">TV48_空间属性</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure</IRI>
+        <Literal xml:lang="zh">TV49_礼俗或流程</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV4_Natural_Landmark</IRI>
+        <Literal xml:lang="zh">TV4_自然标志物</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV50_Ancient_Text</IRI>
+        <Literal xml:lang="zh">TV50 古籍</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV51_Modern_Work</IRI>
+        <Literal xml:lang="zh">TV51_现代作品</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV52_Traditional_Technique</IRI>
+        <Literal xml:lang="zh">TV52_传统技艺</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV52a_Construction_and_Building_Techniques</IRI>
+        <Literal xml:lang="zh">TV52a_营造与构筑技艺</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV52b_Production_and_Everyday-life_Techniques</IRI>
+        <Literal xml:lang="zh">TV52b_生产与生活技艺</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV52c_Decorative_and_Applied_Crafts</IRI>
+        <Literal xml:lang="zh">TV52c_装饰与应用工艺</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV52d_Settlement_Siting_and_Environmental_Shaping_Techniques</IRI>
+        <Literal xml:lang="zh">TV52d_聚落选址与环境营造技艺</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV53_Folk_Arts</IRI>
+        <Literal xml:lang="zh">TV53_民间艺术</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV53a_Performance_Arts</IRI>
+        <Literal xml:lang="zh">TV53a_表演类艺术</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV53b_Oral_and_Narrative_Arts</IRI>
+        <Literal xml:lang="zh">TV53b_口头与叙事艺术</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV53c_Plastic_and_Decorative_Arts</IRI>
+        <Literal xml:lang="zh">TV53c_造型与装饰艺术</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV54_Technical_Procedure</IRI>
+        <Literal xml:lang="zh">TV54_工艺流程</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV55_Performance_Script</IRI>
+        <Literal xml:lang="zh">TV55_表演程式</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV5_Planted_Forest</IRI>
+        <Literal xml:lang="zh">TV5_人造林</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV6_Farmland</IRI>
+        <Literal xml:lang="zh">TV6_田</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV7_Traditional_village</IRI>
+        <Literal xml:lang="en">TV7_Traditional_village</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV7_Traditional_village</IRI>
+        <Literal xml:lang="zh">TV7_传统村落</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV8_Mountain_Range</IRI>
+        <Literal xml:lang="zh">TV8 山体</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element</IRI>
+        <Literal xml:lang="zh">TV9_村落空间要素</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone</IRI>
+        <Literal xml:lang="en">Zone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone</IRI>
+        <Literal xml:lang="en">bot1_Zone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building</IRI>
+        <Literal xml:lang="en">bot3  Building</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building_site</IRI>
+        <Literal xml:lang="en">bot2 building Site</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Interface</IRI>
+        <Literal xml:lang="en">bot6 Interface</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Space</IRI>
+        <Literal xml:lang="en">bot Space</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Storey</IRI>
+        <Literal xml:lang="en">bot4 Storey</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP9_is_jointly_composed_of_(paths_and_nodes)</IRI>
+        <Literal xml:lang="en">TP9 has street system member</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP9_is_jointly_composed_of_(paths_and_nodes)</IRI>
+        <Literal xml:lang="zh">TP9_具有街巷系统成员</Literal>
+    </AnnotationAssertion>
+    
+    
+    
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV21_Local_Natural_Environment_Setting"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV57_Traditional_Village_Recognition_Act"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV58_Traditional_Village_Status_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV59_Ritual_Activity_Occurrence"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP32_recognises_traditional_village"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP33_assigns_traditional_village_status"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP34_follows_ritual_procedure"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV21_Local_Natural_Environment_Setting"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV57_Traditional_Village_Recognition_Act"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV58_Traditional_Village_Status_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV59_Ritual_Activity_Occurrence"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    </SubClassOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP32_recognises_traditional_village"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P140_assigned_attribute_to"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP33_assigns_traditional_village_status"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P141_assigned"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP32_recognises_traditional_village"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV57_Traditional_Village_Recognition_Act"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP32_recognises_traditional_village"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP33_assigns_traditional_village_status"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV57_Traditional_Village_Recognition_Act"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP33_assigns_traditional_village_status"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV58_Traditional_Village_Status_Type"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP34_follows_ritual_procedure"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV59_Ritual_Activity_Occurrence"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP34_follows_ritual_procedure"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV49_Ritual_Custom_or_Procedure"/>
+    </ObjectPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV21_Local_Natural_Environment_Setting</IRI>
+        <Literal xml:lang="zh">TV21_乡土自然环境情境</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV57_Traditional_Village_Recognition_Act</IRI>
+        <Literal xml:lang="zh">TV57_传统村落认定行为</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV58_Traditional_Village_Status_Type</IRI>
+        <Literal xml:lang="zh">TV58_传统村落认定状态类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV59_Ritual_Activity_Occurrence</IRI>
+        <Literal xml:lang="zh">TV59_礼仪活动发生</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP32_recognises_traditional_village</IRI>
+        <Literal xml:lang="zh">TP32_认定传统村落</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP33_assigns_traditional_village_status</IRI>
+        <Literal xml:lang="zh">TP33_赋予传统村落认定状态</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP34_follows_ritual_procedure</IRI>
+        <Literal xml:lang="zh">TP34_遵循礼俗流程</Literal>
+    </AnnotationAssertion>
+
+
+    
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV60_Settlement_Component"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP35_is_settlement_component_of"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV60_Settlement_Component"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP35_is_settlement_component_of"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP35_is_settlement_component_of"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV60_Settlement_Component"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP35_is_settlement_component_of"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV60_Settlement_Component</IRI>
+        <Literal xml:lang="en">TV60_Settlement_Component</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV60_Settlement_Component</IRI>
+        <Literal xml:lang="zh">TV60_聚落组成单元</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP35_is_settlement_component_of</IRI>
+        <Literal xml:lang="en">TP35_is_settlement_component_of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP35_is_settlement_component_of</IRI>
+        <Literal xml:lang="zh">TP35_是聚落的组成单元</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV61_Cemetery"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV62_Local_Building_Type"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV63_Water_Conservancy_Facility"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP36_has_local_building_type"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV61_Cemetery"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV61_Cemetery"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV62_Local_Building_Type"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV63_Water_Conservancy_Facility"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
+    </SubClassOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP36_has_local_building_type"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP36_has_local_building_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP36_has_local_building_type"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV62_Local_Building_Type"/>
+    </ObjectPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV61_Cemetery</IRI>
+        <Literal xml:lang="zh">TV61_墓地</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV62_Local_Building_Type</IRI>
+        <Literal xml:lang="zh">TV62_地方建筑类型</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV63_Water_Conservancy_Facility</IRI>
+        <Literal xml:lang="zh">TV63_水利设施</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP36_has_local_building_type</IRI>
+        <Literal xml:lang="zh">TP36_具有地方建筑类型</Literal>
+    </AnnotationAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP10_affects_local_natural_environment"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_element"/>
+        <Class IRI="http://www.cidoc-crm.org/extensions/crmba/B3_Filled_Morphological_Building_Section"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP9_is_jointly_composed_of_(paths_and_nodes)"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV9_Village_Spatial_Element"/>
+    </ObjectPropertyRange>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV314_壕沟寨墙</IRI><Literal xml:lang="zh">TV314_壕沟寨墙</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV315_堤坝涵洞</IRI><Literal xml:lang="zh">TV315_堤坝涵洞</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV316_石阶铺地</IRI><Literal xml:lang="zh">TV316_石阶铺地</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV317_码头驳岸</IRI><Literal xml:lang="zh">TV317_码头驳岸</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV318_碑幢刻石</IRI><Literal xml:lang="zh">TV318_碑幢刻石</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV319_庭院园林</IRI><Literal xml:lang="zh">TV319_庭院园林</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV31a_古树名木</IRI><Literal xml:lang="zh">TV31a_古树名木</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV31b_产业遗存</IRI><Literal xml:lang="zh">TV31b_产业遗存</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV31c_特殊设施</IRI><Literal xml:lang="zh">TV31c_特殊设施</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV44a_婚恋</IRI><Literal xml:lang="zh">TV44a_婚恋</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV44b_成年礼</IRI><Literal xml:lang="zh">TV44b_成年礼</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV44c_葬礼</IRI><Literal xml:lang="zh">TV44c_葬礼</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV44d_诞生礼</IRI><Literal xml:lang="zh">TV44d_诞生礼</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV45a_交易与集市习俗</IRI><Literal xml:lang="zh">TV45a_交易与集市习俗</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV45b_劳动组织习俗</IRI><Literal xml:lang="zh">TV45b_劳动组织习俗</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV45c_家庭经济习俗</IRI><Literal xml:lang="zh">TV45c_家庭经济习俗</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV45d_社会组织与治理习俗</IRI><Literal xml:lang="zh">TV45d_社会组织与治理习俗</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV45e_聚落选址习俗</IRI><Literal xml:lang="zh">TV45e_聚落选址习俗</Literal></AnnotationAssertion>
+    
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/></Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement</IRI>
+        <Literal xml:lang="en">TV64_Settlement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement</IRI>
+        <Literal xml:lang="zh">TV64_聚落</Literal>
+    </AnnotationAssertion>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV65_Cultural_Heritage_Site"/></Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV65_Cultural_Heritage_Site"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV65_Cultural_Heritage_Site</IRI>
+        <Literal xml:lang="en">TV65_Cultural Heritage Site</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV65_Cultural_Heritage_Site</IRI>
+        <Literal xml:lang="zh">TV65_文化遗产遗址</Literal>
+    </AnnotationAssertion>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV66_Cultural_Heritage_Object"/></Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV66_Cultural_Heritage_Object"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV66_Cultural_Heritage_Object</IRI>
+        <Literal xml:lang="en">TV66_Cultural Heritage Object</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV66_Cultural_Heritage_Object</IRI>
+        <Literal xml:lang="zh">TV66_文化遗产实物</Literal>
+    </AnnotationAssertion>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV67_Cultural_Visual_Item"/></Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV67_Cultural_Visual_Item"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E36_Visual_Item"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV67_Cultural_Visual_Item</IRI>
+        <Literal xml:lang="en">TV67_Cultural Visual Item</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV67_Cultural_Visual_Item</IRI>
+        <Literal xml:lang="zh">TV67_文化图像与图示项</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV68_Village_Place"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP37_has_village_place"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP38_has_village_community"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV68_Village_Place"/>
+        <Class IRI="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    </SubClassOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP37_has_village_place"/>
+        <ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP37_has_village_place"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP37_has_village_place"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV68_Village_Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP38_has_village_community"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV64_Settlement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP38_has_village_community"/>
+        <Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV26_Village_Community"/>
+    </ObjectPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV68_Village_Place</IRI>
+        <Literal xml:lang="zh">TV68_村落地点</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV68_Village_Place</IRI>
+        <Literal xml:lang="en">TV68_Village_Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP37_has_village_place</IRI>
+        <Literal xml:lang="zh">TP37_具有村落地点</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP37_has_village_place</IRI>
+        <Literal xml:lang="en">TP37_has_village_place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP38_has_village_community</IRI>
+        <Literal xml:lang="zh">TP38_具有村落共同体</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP38_has_village_community</IRI>
+        <Literal xml:lang="en">TP38_has_village_community</Literal>
+    </AnnotationAssertion>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></Declaration>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV70_Length_Dimension"/></Declaration>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV71_Area_Dimension"/></Declaration>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV72_Azimuth_Angle_Dimension"/></Declaration>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV73_Elevation_Dimension"/></Declaration>
+    <Declaration><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV74_Slope_Gradient_Dimension"/></Declaration>
+    <Declaration><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP39_has_measurement_dimension"/></Declaration>
+    <Declaration><DataProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP40_has_numeric_value"/></Declaration>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/><Class IRI="http://www.cidoc-crm.org/cidoc-crm/E54_Dimension"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV70_Length_Dimension"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV71_Area_Dimension"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV72_Azimuth_Angle_Dimension"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV73_Elevation_Dimension"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV74_Slope_Gradient_Dimension"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></SubClassOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP39_has_measurement_dimension"/><ObjectProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P43_has_dimension"/></SubObjectPropertyOf>
+    <ObjectPropertyDomain><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP39_has_measurement_dimension"/><Class IRI="http://www.cidoc-crm.org/cidoc-crm/E70_Thing"/></ObjectPropertyDomain>
+    <ObjectPropertyRange><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP39_has_measurement_dimension"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></ObjectPropertyRange>
+    <SubDataPropertyOf><DataProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP40_has_numeric_value"/><DataProperty IRI="http://www.cidoc-crm.org/cidoc-crm/P90_has_value"/></SubDataPropertyOf>
+    <DataPropertyDomain><DataProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP40_has_numeric_value"/><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension"/></DataPropertyDomain>
+    <DataPropertyRange><DataProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TP40_has_numeric_value"/><Datatype abbreviatedIRI="xsd:decimal"/></DataPropertyRange>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension</IRI><Literal xml:lang="zh">TV69_测量维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV69_Measurement_Dimension</IRI><Literal xml:lang="en">TV69_Measurement_Dimension</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV70_Length_Dimension</IRI><Literal xml:lang="zh">TV70_长度维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV71_Area_Dimension</IRI><Literal xml:lang="zh">TV71_面积维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV72_Azimuth_Angle_Dimension</IRI><Literal xml:lang="zh">TV72_方位角维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV73_Elevation_Dimension</IRI><Literal xml:lang="zh">TV73_高程维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TV74_Slope_Gradient_Dimension</IRI><Literal xml:lang="zh">TV74_坡度维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP39_has_measurement_dimension</IRI><Literal xml:lang="zh">TP39_具有测量维度</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP40_has_numeric_value</IRI><Literal xml:lang="zh">TP40_具有数值</Literal></AnnotationAssertion>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot1_Zone"/><Class IRI="https://w3id.org/bot#Zone"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building"/><Class IRI="https://w3id.org/bot#Building"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Building_site"/><Class IRI="https://w3id.org/bot#Site"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Interface"/><Class IRI="https://w3id.org/bot#Interface"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Space"/><Class IRI="https://w3id.org/bot#Space"/></SubClassOf>
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/bot_Storey"/><Class IRI="https://w3id.org/bot#Storey"/></SubClassOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB4_has_space"/><ObjectProperty IRI="https://w3id.org/bot#hasSpace"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB5_has_storey"/><ObjectProperty IRI="https://w3id.org/bot#hasStorey"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_adjacent_zone"/><ObjectProperty IRI="https://w3id.org/bot#adjacentZone"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_element"/><ObjectProperty IRI="https://w3id.org/bot#containsElement"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_contains_zone"/><ObjectProperty IRI="https://w3id.org/bot#containsZone"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_building"/><ObjectProperty IRI="https://w3id.org/bot#hasBuilding"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_element"/><ObjectProperty IRI="https://w3id.org/bot#hasElement"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_has_sub-element"/><ObjectProperty IRI="https://w3id.org/bot#hasSubElement"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_interface_of"/><ObjectProperty IRI="https://w3id.org/bot#interfaceOf"/></SubObjectPropertyOf>
+    <SubObjectPropertyOf><ObjectProperty IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/PB_intersects_zone"/><ObjectProperty IRI="https://w3id.org/bot#intersectsZone"/></SubObjectPropertyOf>
+
+    <SubClassOf><Class IRI="https://w3id.org/tradvillage/ontology/traditionalvillage/TV10_Building_Cluster"/><Class IRI="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/></SubClassOf>
+
+    
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP24i_该类型是...活动</IRI><Literal xml:lang="zh">TP24i_该类型用于活动</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:label"/><IRI>https://w3id.org/tradvillage/ontology/traditionalvillage/TP26i_前一个流程是</IRI><Literal xml:lang="zh">TP26i_前一个流程是</Literal></AnnotationAssertion>
+    </Ontology>

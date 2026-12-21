@@ -1,0 +1,80 @@
+{
+ "01_before": [
+  {
+   "path": "A",
+   "area": "Main"
+  },
+  {
+   "path": "B",
+   "area": "Main"
+  }
+ ],
+ "02_type": [
+  {
+   "path": "A",
+   "area": "Main",
+   "within": true
+  },
+  {
+   "path": "C",
+   "area": "Main",
+   "within": true
+  }
+ ],
+ "03_full": [
+  {
+   "path": "A",
+   "area": "Main",
+   "within": true
+  }
+ ],
+ "04_within_values": [
+  {
+   "path": "A",
+   "area": "Main",
+   "within": true
+  },
+  {
+   "path": "B",
+   "area": "Main",
+   "within": false
+  },
+  {
+   "path": "C",
+   "area": "Main",
+   "within": true
+  }
+ ],
+ "05_frames": [
+  {
+   "path": "A",
+   "area": "Alt",
+   "sameFrame": false
+  },
+  {
+   "path": "A",
+   "area": "Main",
+   "sameFrame": true
+  },
+  {
+   "path": "B",
+   "area": "Alt",
+   "sameFrame": false
+  },
+  {
+   "path": "B",
+   "area": "Main",
+   "sameFrame": true
+  },
+  {
+   "path": "C",
+   "area": "Alt",
+   "sameFrame": false
+  },
+  {
+   "path": "C",
+   "area": "Main",
+   "sameFrame": true
+  }
+ ]
+}

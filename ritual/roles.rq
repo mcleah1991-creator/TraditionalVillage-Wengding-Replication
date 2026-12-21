@@ -1,0 +1,20 @@
+PREFIX g: <urn:wengding:formal:graph:>
+PREFIX id: <urn:wengding:formal:id:>
+PREFIX app: <urn:wengding:formal:app:>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?event ?role ?time ?origin ?claim ?originClaim WHERE {
+ VALUES (?relation ?role) { (crm:P7_took_place_at "venue") (crm:P26_moved_to "destination") }
+ GRAPH g:B {
+   id:le_jiep_20150706 crm:P9_consists_of ?event .
+   ?event ?relation id:square ; crm:P4_has_time-span/rdfs:label ?time .
+   OPTIONAL { ?event crm:P27_moved_from ?origin }
+ }
+ OPTIONAL { GRAPH g:auxB {
+   ?s rdf:subject ?event ; rdf:predicate ?relation ; rdf:object id:square ; app:claim ?claim .
+ }}
+ OPTIONAL { GRAPH g:auxB {
+   ?s2 rdf:subject ?event ; rdf:predicate crm:P27_moved_from ; app:claim ?originClaim .
+ }}
+} ORDER BY ?event

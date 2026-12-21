@@ -1,0 +1,61 @@
+# QJ03. Plain RDF model = frozen EXP-3 graph plus separate asserted addendum.
+PREFIX tv: <https://w3id.org/tradvillage/ontology/traditionalvillage/>
+PREFIX cg: <http://www.cidoc-crm.org/extensions/crmgeo/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX sf: <http://www.opengis.net/ont/sf#>
+PREFIX ex: <urn:wd:exp21:>
+PREFIX ft: <urn:wd:exp21:feature:>
+PREFIX wd: <urn:wd:exp31:>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?Query_ID ?Settlement_ID ?Relation_ID ?Claim_ID ?Predicate ?Evidence_Status ?TP7_Generation
+       ?SpatialElement_ID ?Geometry_ID ?Core_Geometry_ID ?Computed_Relation
+       ?Source_Map_ID ?Source_Page ?SpatialState_ID ?Frame_ID ?CRS ?Core_CRS
+       ?Type_Generation ?Topology_Generation ?Geometry_Evidence_Status ?Core_Evidence_Status
+       ?GeoSPARQL_Result ?element ?g ?core
+WHERE {
+  { SELECT * WHERE {
+    ?settlement a tv:TV64_Settlement ; wd:state ?SpatialState_ID ;
+                tv:TP7_has_village_spatial_element ?element .
+    FILTER(?settlement = wd:Wengding_Settlement)
+    ?element a tv:TV3_Path, geo:Feature ; geo:hasGeometry ?g .
+    ft:WD-Core-S3 a cg:SP6_Declarative_Place, geo:Feature ; geo:hasGeometry ?core .
+    VALUES (?Source_Map_ID ?Source_Page ?SpatialState_ID ?Frame_ID ?targetCRS) {
+      ("M3" 15 "S3" "PL15-Im0-1176-S3" "urn:uuid:c78fc14b-d78b-50cd-a08a-22ca169c3aa9")
+    }
+    ?g a geo:Geometry, sf:LineString ;
+       ex:sheet ?Source_Map_ID ; ex:page ?Source_Page ;
+       ex:state ?SpatialState_ID ; ex:frame ?Frame_ID ;
+       ex:role "physical_or_mapped_feature" ; ex:evidence ?Geometry_Evidence_Status ;
+       geo:asWKT ?lineWKT .
+    ?core a geo:Geometry, sf:Polygon ;
+       ex:sheet ?Source_Map_ID ; ex:page ?Source_Page ;
+       ex:state ?SpatialState_ID ; ex:frame ?Frame_ID ;
+       ex:role "physical_or_mapped_feature" ; ex:evidence ?Core_Evidence_Status ;
+       geo:asWKT ?coreWKT .
+    FILTER(datatype(?lineWKT) = geo:wktLiteral && datatype(?coreWKT) = geo:wktLiteral)
+    BIND(STR(geof:getSRID(?lineWKT)) AS ?CRS)
+    BIND(STR(geof:getSRID(?coreWKT)) AS ?Core_CRS)
+    FILTER(?CRS = ?Core_CRS && ?CRS = ?targetCRS)
+  } }
+  BIND(geof:sfWithin(?lineWKT, ?coreWKT) AS ?GeoSPARQL_Result)
+  FILTER(?GeoSPARQL_Result)
+  BIND(STRAFTER(STR(?element), "urn:wd:exp21:feature:") AS ?SpatialElement_ID)
+  BIND(STRAFTER(STR(?g), "urn:wd:exp21:geometry:") AS ?Geometry_ID)
+  BIND(STRAFTER(STR(?core), "urn:wd:exp21:geometry:") AS ?Core_Geometry_ID)
+  BIND("sfWithin" AS ?Computed_Relation)
+  BIND("Computed" AS ?Topology_Generation)
+  BIND("Asserted" AS ?Type_Generation)
+  BIND("QJ03" AS ?Query_ID)
+  BIND(STRAFTER(STR(?settlement), "urn:wd:exp31:") AS ?Settlement_ID)
+  BIND(tv:TP7_has_village_spatial_element AS ?Predicate)
+  # Annotate the matched edge only. The statement records cannot supply a missing edge.
+  OPTIONAL {
+    ?claim a rdf:Statement ; rdf:subject ?settlement ; rdf:predicate ?Predicate ; rdf:object ?element ;
+           wd:relationID ?Relation_ID ; wd:claimID ?Claim_ID ; wd:evidence ?Evidence_Status ;
+           wd:generation ?TP7_Generation ; wd:sheet ?Source_Map_ID ; wd:page ?Source_Page ;
+           wd:state ?SpatialState_ID .
+  }
+}
+ORDER BY ?SpatialElement_ID ?Geometry_ID ?Core_Geometry_ID

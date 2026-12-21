@@ -1,0 +1,3 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX tv: <https://w3id.org/tradvillage/ontology/traditionalvillage/>
+SELECT ?claim WHERE { ?claim a rdf:Statement ; rdf:predicate tv:TP7_has_village_spatial_element }

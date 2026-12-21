@@ -1,0 +1,18 @@
+PREFIX tv: <https://w3id.org/tradvillage/ontology/traditionalvillage/>
+PREFIX cg: <http://www.cidoc-crm.org/extensions/crmgeo/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX sf: <http://www.opengis.net/ont/sf#>
+PREFIX ex: <https://example.org/synthetic/meta/>
+PREFIX ft: <https://example.org/synthetic/feature/>
+PREFIX wd: <https://example.org/synthetic/study/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?element ?core ?frame ?targetFrame (?frame = ?targetFrame AS ?sameFrame)
+WHERE {
+ ?element a tv:TV3_Path, geo:Feature ; geo:hasGeometry ?g .
+ ft:Zone a cg:SP6_Declarative_Place, geo:Feature ; geo:hasGeometry ?core .
+ ?g ex:frame ?frame .
+ ?core ex:frame ?targetFrame .
+}
+ORDER BY ?element ?core

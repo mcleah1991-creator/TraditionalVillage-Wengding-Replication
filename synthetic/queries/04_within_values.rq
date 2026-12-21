@@ -1,0 +1,47 @@
+# Synthetic only. Adapted from S6/queries/Type_Only.rq
+PREFIX tv: <https://w3id.org/tradvillage/ontology/traditionalvillage/>
+PREFIX cg: <http://www.cidoc-crm.org/extensions/crmgeo/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX sf: <http://www.opengis.net/ont/sf#>
+PREFIX ex: <https://example.org/synthetic/meta/>
+PREFIX ft: <https://example.org/synthetic/feature/>
+PREFIX wd: <https://example.org/synthetic/study/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT
+       ?SpatialElement_ID ?Geometry_ID ?Core_Geometry_ID ?Computed_Relation
+       ?Source_Map_ID ?Source_Page ?SpatialState_ID ?Frame_ID ?CRS ?Core_CRS
+       ?Type_Generation ?Topology_Generation ?Geometry_Evidence_Status ?Core_Evidence_Status
+       ?GeoSPARQL_Result ?element ?g ?core
+WHERE {
+  { SELECT * WHERE {
+    ?element a tv:TV3_Path, geo:Feature ; geo:hasGeometry ?g .
+    ft:Zone a cg:SP6_Declarative_Place, geo:Feature ; geo:hasGeometry ?core .
+    VALUES (?Source_Map_ID ?Source_Page ?SpatialState_ID ?Frame_ID ?targetCRS) {
+      ("ToyMap" 1 "T0" "Frame1" "http://www.opengis.net/def/crs/OGC/1.3/CRS84")
+    }
+    ?g a geo:Geometry, sf:LineString ;
+       ex:sheet ?Source_Map_ID ; ex:page ?Source_Page ;
+       ex:state ?SpatialState_ID ; ex:frame ?Frame_ID ;
+       ex:role "physical_or_mapped_feature" ; ex:evidence ?Geometry_Evidence_Status ;
+       geo:asWKT ?lineWKT .
+    ?core a geo:Geometry, sf:Polygon ;
+       ex:sheet ?Source_Map_ID ; ex:page ?Source_Page ;
+       ex:state ?SpatialState_ID ; ex:frame ?Frame_ID ;
+       ex:role "physical_or_mapped_feature" ; ex:evidence ?Core_Evidence_Status ;
+       geo:asWKT ?coreWKT .
+    FILTER(datatype(?lineWKT) = geo:wktLiteral && datatype(?coreWKT) = geo:wktLiteral)
+    BIND(STR(geof:getSRID(?lineWKT)) AS ?CRS)
+    BIND(STR(geof:getSRID(?coreWKT)) AS ?Core_CRS)
+    FILTER(?CRS = ?Core_CRS && ?CRS = ?targetCRS)
+  } }
+  BIND(geof:sfWithin(?lineWKT, ?coreWKT) AS ?GeoSPARQL_Result)
+  BIND(STRAFTER(STR(?element), "https://example.org/synthetic/feature/") AS ?SpatialElement_ID)
+  BIND(STRAFTER(STR(?g), "https://example.org/synthetic/geometry/") AS ?Geometry_ID)
+  BIND(STRAFTER(STR(?core), "https://example.org/synthetic/geometry/") AS ?Core_Geometry_ID)
+  BIND("sfWithin" AS ?Computed_Relation)
+  BIND("Computed" AS ?Topology_Generation)
+  BIND("Asserted" AS ?Type_Generation)
+}
+ORDER BY ?SpatialElement_ID ?Geometry_ID ?Core_Geometry_ID

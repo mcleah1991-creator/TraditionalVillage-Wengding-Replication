@@ -1,0 +1,236 @@
+@prefix app: <urn:wengding:formal:app:> .
+@prefix claim: <urn:wengding:formal:claim:> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dc1: <http://purl.org/dc/terms/> .
+@prefix g: <urn:wengding:formal:graph:> .
+@prefix id: <urn:wengding:formal:id:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tv: <https://w3id.org/tradvillage/ontology/traditionalvillage/> .
+
+g:B {
+    id:le_jiep a tv:TV43_Folk_Ritual_Activity_Type ;
+        rdfs:label "关寨门（le jiep）" .
+
+    id:lower_built a tv:TV9_Village_Spatial_Element ;
+        rdfs:label "下方村门（物质要素）" ;
+        crm:P53_has_former_or_current_location id:lower ;
+        tv:TP18_has_function_type id:gate_function .
+
+    id:ritual_character a tv:TV48_Spatial_Attribute ;
+        rdfs:label "仪式性" .
+
+    id:square_site a tv:TV28_Public_Space ;
+        rdfs:label "中央广场（物质场址）" ;
+        crm:P53_has_former_or_current_location id:square ;
+        tv:TP25_has_spatial_attribute_type id:ritual_character .
+
+    id:ts_collect a crm:E52_Time-Span ;
+        rdfs:label "15–16时" .
+
+    id:ts_cook a crm:E52_Time-Span ;
+        rdfs:label "村落下部处理之后" .
+
+    id:ts_deposit a crm:E52_Time-Span ;
+        rdfs:label "广场净护结束后" .
+
+    id:ts_housestart a crm:E52_Time-Span ;
+        rdfs:label "同一时段" .
+
+    id:ts_lowwork a crm:E52_Time-Span ;
+        rdfs:label "首领家初始活动之后" .
+
+    id:ts_outbound a crm:E52_Time-Span ;
+        rdfs:label "约17:30" .
+
+    id:ts_protect a crm:E52_Time-Span ;
+        rdfs:label "长者返回后" .
+
+    id:ts_return a crm:E52_Time-Span ;
+        rdfs:label "19:45" .
+
+    id:ts_weave a crm:E52_Time-Span ;
+        rdfs:label "午后初段" .
+
+    id:upper_built a tv:TV9_Village_Spatial_Element ;
+        rdfs:label "上方主门（物质要素）" ;
+        crm:P53_has_former_or_current_location id:upper ;
+        tv:TP18_has_function_type id:gate_function .
+
+    id:west_built a tv:TV9_Village_Spatial_Element ;
+        rdfs:label "通墓地的西门（物质要素）" ;
+        crm:P53_has_former_or_current_location id:west ;
+        tv:TP18_has_function_type id:gate_function .
+
+    id:children a crm:E74_Group ;
+        rdfs:label "儿童" .
+
+    id:donors a crm:E74_Group ;
+        rdfs:label "携供物的妇女" .
+
+    id:makers a crm:E74_Group ;
+        rdfs:label "约二十名男性村民" .
+
+    id:nine_elders a crm:E74_Group ;
+        rdfs:label "九位村中长者" .
+
+    id:returners a crm:E74_Group ;
+        rdfs:label "返村长者" .
+
+    id:villagers a crm:E74_Group ;
+        rdfs:label "部分其他村民" .
+
+    id:women a crm:E74_Group ;
+        rdfs:label "妇女" .
+
+    id:gate_function a tv:TV56_Function_Type ;
+        rdfs:label "聚落出入口" .
+
+    id:cemetery a crm:E53_Place ;
+        rdfs:label "墓地" .
+
+    id:date a crm:E52_Time-Span ;
+        rdfs:label "2015-07-06" .
+
+    id:tourist a crm:E53_Place ;
+        rdfs:label "旅游门" .
+
+    id:officiants a crm:E74_Group ;
+        rdfs:label "仪式执行者" .
+
+    id:collect a crm:E7_Activity ;
+        rdfs:label "接收各户食物" ;
+        crm:P14_carried_out_by id:donors ;
+        crm:P4_has_time-span id:ts_collect ;
+        crm:P7_took_place_at id:square .
+
+    id:cook a crm:E7_Activity ;
+        rdfs:label "回首领家烹煮" ;
+        crm:P4_has_time-span id:ts_cook ;
+        crm:P7_took_place_at id:house .
+
+    id:housestart a crm:E7_Activity ;
+        rdfs:label "首领家开始处理另一份祭牲" ;
+        crm:P183_ends_before_the_start_of id:lowwork ;
+        crm:P4_has_time-span id:ts_housestart ;
+        crm:P7_took_place_at id:house .
+
+    id:lowwork a crm:E7_Activity ;
+        rdfs:label "到村落下部处理" ;
+        crm:P183_ends_before_the_start_of id:cook ;
+        crm:P4_has_time-span id:ts_lowwork ;
+        crm:P7_took_place_at id:lowarea .
+
+    id:weave a crm:E7_Activity ;
+        rdfs:label "广场共同备物" ;
+        crm:P14_carried_out_by id:makers ;
+        crm:P176_starts_before_the_start_of id:protect ;
+        crm:P4_has_time-span id:ts_weave ;
+        crm:P7_took_place_at id:square .
+
+    id:lowarea a crm:E53_Place ;
+        rdfs:label "村落下部" ;
+        crm:P89_falls_within id:extent .
+
+    id:outbound a crm:E9_Move ;
+        rdfs:label "长者携供物去林地" ;
+        crm:P14_carried_out_by id:nine_elders ;
+        crm:P176_starts_before_the_start_of id:protect,
+            id:return ;
+        crm:P26_moved_to id:grove ;
+        crm:P4_has_time-span id:ts_outbound .
+
+    id:lower a crm:E53_Place ;
+        rdfs:label "下方村门" ;
+        crm:P89_falls_within id:extent .
+
+    id:return a crm:E9_Move ;
+        rdfs:label "长者从 Mut 林地返回广场" ;
+        crm:P14_carried_out_by id:returners ;
+        crm:P26_moved_to id:square ;
+        crm:P27_moved_from id:grove ;
+        crm:P4_has_time-span id:ts_return .
+
+    id:upper a crm:E53_Place ;
+        rdfs:label "上方主门" ;
+        crm:P89_falls_within id:extent .
+
+    id:west a crm:E53_Place ;
+        rdfs:label "通墓地的西门" ;
+        crm:P89_falls_within id:extent .
+
+    id:deposit a crm:E9_Move ;
+        rdfs:label "送物至三门并安置" ;
+        crm:P11_had_participant id:villagers ;
+        crm:P14_carried_out_by id:officiants ;
+        crm:P26_moved_to id:lower,
+            id:upper,
+            id:west ;
+        crm:P4_has_time-span id:ts_deposit .
+
+    id:house a crm:E53_Place ;
+        rdfs:label "村首领家" ;
+        crm:P89_falls_within id:extent .
+
+    id:grove a crm:E53_Place ;
+        rdfs:label "Mut 林地" ;
+        crm:P89_falls_within id:extent .
+
+    id:protect a crm:E7_Activity ;
+        rdfs:label "在中央广场寨桩旁举行净护" ;
+        crm:P11_had_participant id:children,
+            id:women ;
+        crm:P14_carried_out_by id:officiants ;
+        crm:P183_ends_before_the_start_of id:deposit ;
+        crm:P4_has_time-span id:ts_protect ;
+        crm:P7_took_place_at id:square .
+
+    id:square a crm:E53_Place ;
+        rdfs:label "中央广场" ;
+        crm:P89_falls_within id:extent .
+
+    id:le_jiep_20150706 a tv:TV59_Ritual_Activity_Occurrence ;
+        rdfs:label "2015年7月6日翁丁关寨门" ;
+        crm:P4_has_time-span id:date ;
+        crm:P7_took_place_at id:extent ;
+        crm:P9_consists_of id:collect,
+            id:cook,
+            id:deposit,
+            id:housestart,
+            id:lowwork,
+            id:outbound,
+            id:protect,
+            id:return,
+            id:weave ;
+        tv:TP24_has_ritual_activity_type id:le_jiep .
+
+    id:extent a crm:E53_Place ;
+        rdfs:label "按本次涉及地点定义的粗粒度空间范围" .
+}
+g:auxB {
+    id:assertion-772c842a48957968016aa03c44a0e4e54b4e23caf50432b31162b680825b9143 a rdf:Statement ;
+        rdf:object id:square ;
+        rdf:predicate crm:P26_moved_to ;
+        rdf:subject id:return ;
+        app:claim claim:F09 .
+    id:assertion-a26ab3c50a87f7c0194898cb437630dfe7596d6f4448ef531e5fec3e149e737c a rdf:Statement ;
+        rdf:object id:square ;
+        rdf:predicate crm:P7_took_place_at ;
+        rdf:subject id:collect ;
+        app:claim claim:F03 .
+    id:assertion-a3617d673cc9ad0dda7b9fbbc7aaa378e60c6ddea41377f6e7cacc5b94b106dc a rdf:Statement ;
+        rdf:object id:square ;
+        rdf:predicate crm:P7_took_place_at ;
+        rdf:subject id:weave ;
+        app:claim claim:F02 .
+    id:assertion-cfa0cbadc0c4dec267d47aaa552a5b252638afbedec24ec9a5262aad340f6fb7 a rdf:Statement ;
+        rdf:object id:square ;
+        rdf:predicate crm:P7_took_place_at ;
+        rdf:subject id:protect ;
+        app:claim claim:F10 .
+    id:assertion-fba666e3a598c0e793024c47ff7b66316908185a4b6480211aa1ea8f1131be98 a rdf:Statement ;
+        rdf:object id:grove ;
+        rdf:predicate crm:P27_moved_from ;
+        rdf:subject id:return ;
+        app:claim claim:F08 .
+}

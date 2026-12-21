@@ -1,0 +1,14 @@
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX sf: <http://www.opengis.net/ont/sf#>
+PREFIX ex: <https://example.org/synthetic/meta/>
+SELECT ?a ?b ?wa ?wb ?withinAB ?containsBA ?disjointAB ?intersectsAB ?touchesAB WHERE {
+ ?a a sf:LineString ; ex:frame ?frame ; geo:asWKT ?wa .
+ ?b a sf:Polygon ; ex:frame ?frame ; geo:asWKT ?wb .
+ FILTER(geof:getSRID(?wa)=geof:getSRID(?wb))
+ BIND(geof:sfWithin(?wa,?wb) AS ?withinAB)
+ BIND(geof:sfContains(?wb,?wa) AS ?containsBA)
+ BIND(geof:sfDisjoint(?wa,?wb) AS ?disjointAB)
+ BIND(geof:sfIntersects(?wa,?wb) AS ?intersectsAB)
+ BIND(geof:sfTouches(?wa,?wb) AS ?touchesAB)
+} ORDER BY ?a
